@@ -21,7 +21,15 @@ Copyright © 2026 勝盛 宏. All rights reserved.
 第三者の素材、ライブラリ及び情報は、それぞれの権利及び利用条件に従います。本条件は第三者ライセンスで認められた権利を制限しません。
 
 ### 免責事項
-本アプリは現状有姿で提供され、掲載情報の正確性・完全性・最新性を保証しません。行政手続き等は公式情報をご確認ください。法令で許される範囲で、利用に伴う損害について責任を負いません。
+本アプリは現状有姿で提供され、掲載情報の正確性・完全性・最新性を保証しません。行政手続き等は公式情報をご確認ください。責任の有無及び範囲は適用法令に従います。
+
+### 正規提供物と第三者による悪用
+
+- 正規公開先は https://sodachinavi-project.github.io/sodachinavi/ です。利用者は正規公開先を確認し、不審な入力、認証、支払い又はアクセス許可の要求があった場合は操作を中止し、配布元等に確認してください。保護者向け案内は [安全なご利用について](https://sodachinavi-project.github.io/sodachinavi/safety.html) をご覧ください。
+- 第三者が開発者の承諾なく作成・公開した偽装サイト、偽装アプリ、改変版その他の非正規提供物は、開発者の提供物ではありません。開発者は、その作成者・運営者の行為を管理又は保証するものではありません。
+- 第三者によるなりすまし、無断の複製・改変・再配布、フィッシング、不正アクセスその他の不正行為によって生じた損害について、開発者に帰責事由がない場合、開発者は賠償責任を負いません。本項は、開発者の故意又は過失に起因する損害その他法令上負うべき責任を免除し、又は利用者の法令上の権利を制限するものではありません。
+- 正規公開先について安全上の疑義が生じた場合、合理的に可能な範囲で事実確認、必要な注意喚起、公開の一時停止、正常版の復旧等を行います。常時監視又はすべての偽装サイト等の発見を保証するものではありません。
+- 本条は、法令、GitHub利用規約又は適用される第三者ライセンスにより認められる権利を制限せず、正規公開先へのリンクの共有を妨げません。
 
 ## English
 
@@ -33,4 +41,12 @@ Institutional deployment, provision of the staff desktop application, collaborat
 
 Third-party materials remain subject to their respective terms. Nothing herein restricts rights granted under applicable third-party licenses.
 
-The application is provided as is, without warranties, to the extent permitted by applicable law. Users should verify administrative information with official sources. Liability is limited to the extent permitted by applicable law.
+The application is provided as is. The accuracy, completeness and currency of information are not guaranteed, to the extent permitted by applicable law. Users should verify administrative information with official sources. The existence and scope of liability are governed by applicable law.
+
+### Official application and third-party misuse
+
+- The official site is https://sodachinavi-project.github.io/sodachinavi/. Users should verify this address and stop if they encounter suspicious requests for information, authentication, payment or access permissions. See the [safe-use guidance](https://sodachinavi-project.github.io/sodachinavi/safety.html) (Japanese).
+- Unauthorized sites, impersonating applications, modified versions or other unofficial offerings created or published by third parties are not supplied by the developer. The developer does not control or guarantee the conduct of their creators or operators.
+- The developer is not liable for losses caused by third-party impersonation, unauthorized copying, modification or redistribution, phishing, unauthorized access or other misuse where the developer is not legally at fault or otherwise responsible. This provision does not exclude liability arising from the developer's intentional acts or negligence, any other liability required by law, or the statutory rights of users.
+- If there is a security concern involving the official site, the developer will, to the extent reasonably possible, investigate, provide appropriate notices, suspend publication if needed and restore a known-good version. Continuous monitoring or detection of all impersonating sites is not guaranteed.
+- Nothing in this section restricts rights under applicable law, GitHub's Terms of Service or applicable third-party licenses, or prevents sharing links to the official site.

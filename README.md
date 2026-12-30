@@ -21,6 +21,15 @@
 ## 正式公開先 / Official site
 https://sodachinavi-project.github.io/sodachinavi/
 
+## 安全なご利用について / Safe use
+
+就学支援ナビは無償提供のアプリであり、アカウント登録、ログイン、パスワード、認証コード、支払いを求めることはありません。正規公開先を確認し、不審な要求やブラウザの警告が表示された場合は操作を中止してください。
+
+- [保護者向け：安全なご利用について（Web）](https://sodachinavi-project.github.io/sodachinavi/safety.html)
+- [保護者向け：安全利用のご案内（A4 PDF）](https://sodachinavi-project.github.io/sodachinavi/safety-guide.pdf)
+
+第三者による偽装・悪用と責任範囲については [LICENSE.md](LICENSE.md) をご確認ください。
+
 ## 著作権・利用条件 / Copyright and terms
 Copyright © 2026 勝盛 宏. All rights reserved.
 
