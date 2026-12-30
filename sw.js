@@ -1,12 +1,12 @@
 // SodachiNavi Phase02d PWA wrapper. Only public static assets; no child data.
 // Each new release increments VERSION. Cache prefix is scoped to this Pages repo.
-const VERSION = '20261229-phase12b-pwa29';
+const VERSION = '20261230-phase12c-pwa30';
 const SCOPE = self.registration.scope;
 const PREFIX = 'sodachinavi-static:' + SCOPE + ':';
 const CACHE = PREFIX + VERSION;
 const INDEX = new URL('index.html', SCOPE).href;
 const ROOT = new URL('./', SCOPE).href;
-const ASSETS = ['index.html','navi-data.js','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','QR-LICENSE.txt']
+const ASSETS = ['index.html','navi-data.js','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png','QR-LICENSE.txt','safety.html','safety-guide.pdf']
   .map(file => new URL(file, SCOPE).href);
 const STATIC = new Set(ASSETS);
 self.addEventListener('install', event => {
